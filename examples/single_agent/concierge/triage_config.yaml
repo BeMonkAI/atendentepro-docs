@@ -1,0 +1,11 @@
+# Issue #677: one agent with its own persona and tools, no triage routing.
+# Every other agent (flow, knowledge, escalation, feedback, farewell, ...)
+# is turned off whatever the include_* flags say.
+mode: single_agent
+
+# Required in single_agent mode: this IS the agent's whole prompt.
+custom_prompt: |
+  Voce e a concierge interna da empresa. Responde duvidas dos colaboradores
+  sobre salas de reuniao e agenda, em tom cordial e direto.
+  Use a ferramenta lookup_room para conferir se uma sala esta livre antes
+  de responder sobre disponibilidade.
